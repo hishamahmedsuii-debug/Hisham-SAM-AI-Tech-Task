@@ -1,0 +1,438 @@
+
+/* =========================================
+   TASKORA — RESPONSIVE DESIGN
+   ========================================= */
+
+
+/* LARGE LAPTOPS */
+@media (max-width: 1200px) {
+
+    :root {
+        --sidebar-width: 225px;
+    }
+
+    .page-content {
+        padding: 30px 25px 40px;
+    }
+
+    .topbar {
+        padding: 0 25px;
+    }
+
+    .stats-grid {
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 15px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .calendar-layout {
+        grid-template-columns: minmax(0, 1fr) 240px;
+    }
+
+}
+
+
+/* TABLETS */
+@media (max-width: 900px) {
+
+    :root {
+        --sidebar-width: 75px;
+    }
+
+    .sidebar {
+        padding: 20px 10px 0;
+        align-items: center;
+    }
+
+    .brand {
+        justify-content: center;
+        padding: 0;
+        margin-bottom: 35px;
+    }
+
+    .brand span,
+    .menu-label,
+    .nav-item span,
+    .upgrade-card,
+    .profile-info,
+    .profile-more {
+        display: none;
+    }
+
+    .navigation {
+        width: 100%;
+    }
+
+    .nav-item {
+        justify-content: center;
+        padding: 13px 8px;
+    }
+
+    .nav-item svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .sidebar-profile {
+        justify-content: center;
+        padding: 16px 0;
+    }
+
+    .profile-dropdown {
+        left: 65px;
+        bottom: 10px;
+        width: 190px;
+    }
+
+    .main-content {
+        margin-left: var(--sidebar-width);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .calendar-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule-card {
+        min-height: 180px;
+    }
+
+    .analytics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .task-list-header,
+    .task-row {
+        grid-template-columns: minmax(150px, 1fr) 90px 110px 85px;
+        gap: 8px;
+        padding-left: 13px;
+        padding-right: 13px;
+    }
+
+}
+
+
+/* SMALL TABLETS AND LARGE PHONES */
+@media (max-width: 650px) {
+
+    :root {
+        --sidebar-width: 0px;
+        --topbar-height: 62px;
+    }
+
+    .sidebar {
+        width: 250px;
+        transform: translateX(-100%);
+        align-items: stretch;
+        padding: 20px 15px 0;
+        box-shadow: 10px 0 35px rgba(0, 0, 0, 0.3);
+    }
+
+    .sidebar.mobile-open {
+        transform: translateX(0);
+    }
+
+    .brand {
+        justify-content: flex-start;
+        padding: 0 7px;
+        margin-bottom: 30px;
+    }
+
+    .brand span,
+    .menu-label,
+    .nav-item span,
+    .upgrade-card,
+    .profile-info,
+    .profile-more {
+        display: block;
+    }
+
+    .menu-label {
+        display: block;
+    }
+
+    .navigation {
+        width: 100%;
+    }
+
+    .nav-item {
+        justify-content: flex-start;
+        padding: 12px 13px;
+    }
+
+    .nav-item span {
+        font-size: 13px;
+    }
+
+    .sidebar-profile {
+        justify-content: flex-start;
+        padding: 16px 5px;
+    }
+
+    .profile-dropdown {
+        left: 0;
+        bottom: 72px;
+        width: 100%;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .topbar {
+        padding: 0 15px;
+        gap: 12px;
+    }
+
+    .mobile-menu-btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 35px;
+        height: 35px;
+        flex-shrink: 0;
+    }
+
+    .mobile-menu-btn svg {
+        width: 21px;
+    }
+
+    .search-container {
+        width: auto;
+        flex: 1;
+    }
+
+    .search-shortcut {
+        display: none;
+    }
+
+    .topbar-actions {
+        gap: 7px;
+    }
+
+    .page-content {
+        padding: 25px 15px 40px;
+    }
+
+    .welcome-header,
+    .page-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 22px;
+    }
+
+    .welcome-header h1,
+    .page-header h1 {
+        font-size: 23px;
+    }
+
+    .current-date {
+        align-self: flex-start;
+    }
+
+    .stats-grid {
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 14px;
+    }
+
+    .stat-card h2 {
+        font-size: 23px;
+    }
+
+    .stat-top {
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 10px;
+    }
+
+    .stat-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .stat-label {
+        font-size: 10px;
+    }
+
+    .content-card {
+        padding: 16px;
+    }
+
+    .today-card,
+    .weekly-card {
+        min-height: auto;
+    }
+
+    .task-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .task-tabs {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .filter-tab {
+        flex: 1;
+        padding: 8px 5px;
+    }
+
+    .task-filters {
+        width: 100%;
+    }
+
+    .small-search {
+        flex: 1;
+        width: auto;
+    }
+
+    .task-filters select {
+        max-width: 145px;
+    }
+
+    .task-list-container {
+        overflow-x: auto;
+    }
+
+    .task-list-header,
+    .task-row {
+        min-width: 590px;
+    }
+
+    .analytics-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .calendar-day {
+        min-height: 58px;
+        padding: 5px;
+    }
+
+    .calendar-day-number {
+        width: 21px;
+        height: 21px;
+        font-size: 9px;
+    }
+
+    .calendar-navigation h3 {
+        min-width: 110px;
+        font-size: 12px;
+    }
+
+}
+
+
+/* SMALL MOBILE PHONES */
+@media (max-width: 400px) {
+
+    .page-content {
+        padding: 20px 11px 30px;
+    }
+
+    .topbar {
+        padding: 0 10px;
+        gap: 7px;
+    }
+
+    .search-container {
+        padding: 0 8px;
+        gap: 6px;
+    }
+
+    .search-container input {
+        font-size: 10px;
+    }
+
+    .topbar-avatar {
+        width: 29px;
+        height: 29px;
+    }
+
+    .topbar-actions {
+        gap: 4px;
+    }
+
+    .stats-grid {
+        gap: 8px;
+    }
+
+    .stat-card {
+        padding: 11px;
+    }
+
+    .stat-card h2 {
+        font-size: 21px;
+    }
+
+    .stat-icon {
+        width: 29px;
+        height: 29px;
+    }
+
+    .stat-icon svg {
+        width: 16px;
+    }
+
+    .stat-label {
+        font-size: 9px;
+    }
+
+    .welcome-header h1 {
+        font-size: 20px;
+    }
+
+    .modal-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .task-modal {
+        padding: 19px;
+    }
+
+    .calendar-day {
+        min-height: 49px;
+        margin: 1px;
+    }
+
+    .calendar-weekdays {
+        font-size: 9px;
+    }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
